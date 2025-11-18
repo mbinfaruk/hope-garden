@@ -54,7 +54,7 @@
       font-weight: 700;
     }
     .logo > img{
-      height: clamp(28px, 5vw, 50px);
+      height: 45px;
     }
 
     nav ul {
@@ -139,4 +139,7 @@
       nav ul{
         gap: 10px;
       }
+      .logo > img{
+      height: 25px;
+    }
     }
