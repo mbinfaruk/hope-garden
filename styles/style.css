@@ -136,6 +136,9 @@
 
     /* my mobile */
     @media screen and (max-width:412px) {
+      nav{
+        padding: 5px;
+      }
       nav ul{
         gap: 10px;
       }
